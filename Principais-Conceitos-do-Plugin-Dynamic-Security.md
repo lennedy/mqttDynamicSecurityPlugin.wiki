@@ -1,4 +1,4 @@
-# Cliente
+## Cliente
 O cliente é a representação das entidades que farão uso do protocolo. Esses podem ser executados de um programa rodando em python, de um firmware sendo executado em um microcontrolador de uma linha de código sendo executada em um terminal.
 
 imagem mostrando um comando do terminal para publicar uma mensagem.
@@ -18,3 +18,11 @@ O comando para criar um novo cliente no terminal do linux é o:
 
 `mosquitto_ctrl -u admin-user dynsec createClient teste`
 
+## Grupo
+
+As propriedades do grupo são:
+
+*  **nome**: Nome do grupo
+*  **papeis**: Quais papeis estão associados a esse grupo
+*  **nome amigável**:
+*  **descrição**:
