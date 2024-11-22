@@ -24,5 +24,12 @@ As propriedades do grupo são:
 
 *  **nome**: Nome do grupo
 *  **papeis**: Quais papeis estão associados a esse grupo
-*  **nome amigável**:
-*  **descrição**:
+*  **nome amigável**: opcional
+*  **descrição**: opcional
+
+## Papeis
+
+* **Nome**: Nome do papel
+* **ACL**: Lista de controle de acesso
+* *nome amigável*:
+* **descrição**:
