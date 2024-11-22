@@ -31,5 +31,5 @@ As propriedades do grupo são:
 
 * **Nome**: Nome do papel
 * **ACL**: Lista de controle de acesso
-* *nome amigável*:
+* **nome amigável**:
 * **descrição**:
