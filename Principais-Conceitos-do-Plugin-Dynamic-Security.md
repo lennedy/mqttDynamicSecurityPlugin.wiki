@@ -5,7 +5,7 @@ imagem mostrando um comando do terminal para publicar uma mensagem.
 
 Na estrutura do cliente existem:
 
-* nome: Um nome de cliente
+* **nome**: Um nome de cliente
 * senha: senha para o cliente publicar ou se inscrever em um tópico
 * id de cliente (opcional)
 * grupos aos quais o cliente faz parte
