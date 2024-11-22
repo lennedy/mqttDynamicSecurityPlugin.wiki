@@ -6,16 +6,15 @@ imagem mostrando um comando do terminal para publicar uma mensagem.
 Na estrutura do cliente existem:
 
 * **nome**: Um nome de cliente
-* senha: senha para o cliente publicar ou se inscrever em um tópico
-* id de cliente (opcional)
-* grupos aos quais o cliente faz parte
-* papeis aos quais o cliente está vinculado
-* nome amigável
-* descrição do usuário
-* habilitado : os clientes podem ser desabilitados
+* **senha**: senha para o cliente publicar ou se inscrever em um tópico
+* **id**: id de cliente** (opcional)
+* **gurpos**: grupos aos quais o cliente faz parte
+* **papeis**: papeis aos quais o cliente está vinculado
+* **nome amigável**
+* **descrição do usuário**
+* **habilitado**: os clientes podem ser desabilitados
 
-O comando para criar um novo cliente é o 
+O comando para criar um novo cliente no terminal do linux é o:
 
 `mosquitto_ctrl -u admin-user dynsec createClient teste`
-
 
