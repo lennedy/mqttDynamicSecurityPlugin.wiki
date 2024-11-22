@@ -1,0 +1,21 @@
+# Cliente
+O cliente é a representação das entidades que farão uso do protocolo. Esses podem ser executados de um programa rodando em python, de um firmware sendo executado em um microcontrolador de uma linha de código sendo executada em um terminal.
+
+imagem mostrando um comando do terminal para publicar uma mensagem.
+
+Na estrutura do cliente existem:
+
+* nome: Um nome de cliente
+* senha: senha para o cliente publicar ou se inscrever em um tópico
+* id de cliente (opcional)
+* grupos aos quais o cliente faz parte
+* papeis aos quais o cliente está vinculado
+* nome amigável
+* descrição do usuário
+* habilitado : os clientes podem ser desabilitados
+
+O comando para criar um novo cliente é o 
+
+`mosquitto_ctrl -u admin-user dynsec createClient teste`
+
+
